@@ -1,0 +1,14 @@
+openai
+python-dotenv
+msal
+requests
+pypdf
+python-docx
+fastapi
+uvicorn
+playwright
+chromium
+apify-client
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

@@ -1,0 +1,32 @@
+# ── Python ──
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ── Secrets / credentials (config/) — NEVER commit these ──
+.env
+config/.env
+config/credentials.json
+config/gmail_token_cache.json
+config/*token*.json
+*.bin
+
+# ── Runtime state (data/) — machine-specific, regenerated at runtime ──
+data/
+
+# ── Logs ──
+logs/
+*.log
+
+# ── Editor / OS ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# NOTE: prompt files (config/apollo_system_prompt.txt,
+# config/marketing_campaign_system_prompt.json) ARE tracked as app defaults.
